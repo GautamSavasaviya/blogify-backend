@@ -1,8 +1,6 @@
 import uuid
-from django.conf import settings
 from django.db import models
 from django.utils import timezone
-from django.utils.text import slugify
 from django.contrib.auth import get_user_model
 
 User = get_user_model()
@@ -10,7 +8,7 @@ User = get_user_model()
 
 # ---------------------------------------------------------------------
 # Time & Identity Mixins
-# ---------------------------------------------------------------------
+# ----------------------------------------`-----------------------------
 
 
 class TimeMixin:
