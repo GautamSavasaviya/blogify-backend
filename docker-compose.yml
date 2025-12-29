@@ -1,7 +1,6 @@
 version: "3.9"
 
 x-backend-image: &backend-image
-  image: blogify-backend:local
   build:
     context: .
     dockerfile: Dockerfile
