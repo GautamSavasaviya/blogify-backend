@@ -50,6 +50,7 @@ THIRD_PARTY_APPS = []
 
 CUSTOM_APPS = [
     'core',
+    'users',
 ]
 
 INSTALLED_APPS += THIRD_PARTY_APPS + CUSTOM_APPS
